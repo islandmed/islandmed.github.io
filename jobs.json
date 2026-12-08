@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07",
+"generated": "2026-12-08",
 "max_age_days": 90,
 "regions": [
 "North America",
@@ -279,22 +279,6 @@
 "new": false
 },
 {
-"id": "greenhouse:epicgames:6224462004",
-"title": "Senior Character Artist",
-"studio": "Epic Games",
-"location": "Cary, North Carolina, United States",
-"regions": [
-"North America"
-],
-"remote": false,
-"posted": "2026-10-22",
-"url": "https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004",
-"sector": "games",
-"role": "character",
-"contract": false,
-"new": false
-},
-{
 "id": "greenhouse:epicgames:6224464004",
 "title": "Senior Character Artist",
 "studio": "Epic Games",
@@ -305,6 +289,22 @@
 "remote": false,
 "posted": "2026-10-22",
 "url": "https://epicgames.com/careers/jobs/6224464004?gh_jid=6224464004",
+"sector": "games",
+"role": "character",
+"contract": false,
+"new": false
+},
+{
+"id": "greenhouse:epicgames:6224462004",
+"title": "Senior Character Artist",
+"studio": "Epic Games",
+"location": "Cary, North Carolina, United States",
+"regions": [
+"North America"
+],
+"remote": false,
+"posted": "2026-10-22",
+"url": "https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004",
 "sector": "games",
 "role": "character",
 "contract": false,
