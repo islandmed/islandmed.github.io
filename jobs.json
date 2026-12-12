@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-11",
+"generated": "2026-12-12",
 "max_age_days": 90,
 "regions": [
 "North America",
@@ -52,7 +52,7 @@
 "sector": "games",
 "role": "environment",
 "contract": false,
-"new": true
+"new": false
 },
 {
 "id": "greenhouse:2k:8226911003",
@@ -68,7 +68,7 @@
 "sector": "games",
 "role": "environment",
 "contract": false,
-"new": true
+"new": false
 },
 {
 "id": "greenhouse:2k:8225685003",
@@ -84,7 +84,7 @@
 "sector": "games",
 "role": "environment",
 "contract": false,
-"new": true
+"new": false
 },
 {
 "id": "lever-eu:quanticdream:cd146889-1f17-4bfe-b306-f891792af9b2",
