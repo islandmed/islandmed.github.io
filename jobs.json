@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-15",
+"generated": "2026-12-16",
 "max_age_days": 90,
 "regions": [
 "North America",
@@ -38,6 +38,22 @@
 },
 "studios": 83,
 "roles": [
+{
+"id": "ashby:arenanet:d1aafb19-32b1-4529-aeb0-35da042271d2",
+"title": "Junior Character Artist (Contract)",
+"studio": "ArenaNet",
+"location": "Remote",
+"regions": [
+"North America"
+],
+"remote": true,
+"posted": "2026-12-15",
+"url": "https://jobs.ashbyhq.com/arenanet/d1aafb19-32b1-4529-aeb0-35da042271d2",
+"sector": "games",
+"role": "character",
+"contract": true,
+"new": true
+},
 {
 "id": "greenhouse:2k:8226910003",
 "title": "Lead Level Artist",
@@ -435,22 +451,6 @@
 "url": "https://www.riotgames.com/en/work-with-us/job/8279690?gh_jid=8279690",
 "sector": "games",
 "role": "character",
-"contract": false,
-"new": false
-},
-{
-"id": "greenhouse:riotgames:8187663",
-"title": "Principal 3D Environment Artist - Unpublished R&D Product",
-"studio": "Riot Games",
-"location": "Los Angeles, USA",
-"regions": [
-"North America"
-],
-"remote": false,
-"posted": "2026-10-12",
-"url": "https://www.riotgames.com/en/work-with-us/job/8187663?gh_jid=8187663",
-"sector": "games",
-"role": "environment",
 "contract": false,
 "new": false
 },
