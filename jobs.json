@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-19",
+"generated": "2026-12-20",
 "max_age_days": 90,
 "regions": [
 "North America",
@@ -52,7 +52,7 @@
 "sector": "games",
 "role": "character",
 "contract": false,
-"new": true
+"new": false
 },
 {
 "id": "ashby:arenanet:d1aafb19-32b1-4529-aeb0-35da042271d2",
@@ -135,22 +135,6 @@
 "new": false
 },
 {
-"id": "greenhouse:epicgames:6286042004",
-"title": "Lead Character Artist",
-"studio": "Epic Games",
-"location": "Multiple Locations",
-"regions": [
-"North America"
-],
-"remote": false,
-"posted": "2026-12-09",
-"url": "https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004",
-"sector": "games",
-"role": "character",
-"contract": false,
-"new": false
-},
-{
 "id": "greenhouse:epicgames:6284369004",
 "title": "Lead Character Artist",
 "studio": "Epic Games",
@@ -161,6 +145,22 @@
 "remote": false,
 "posted": "2026-12-09",
 "url": "https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004",
+"sector": "games",
+"role": "character",
+"contract": false,
+"new": false
+},
+{
+"id": "greenhouse:epicgames:6286042004",
+"title": "Lead Character Artist",
+"studio": "Epic Games",
+"location": "Multiple Locations",
+"regions": [
+"North America"
+],
+"remote": false,
+"posted": "2026-12-09",
+"url": "https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004",
 "sector": "games",
 "role": "character",
 "contract": false,
