@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21",
+"generated": "2026-12-22",
 "max_age_days": 90,
 "regions": [
 "North America",
@@ -71,22 +71,6 @@
 "new": false
 },
 {
-"id": "greenhouse:2k:8226910003",
-"title": "Lead Level Artist",
-"studio": "2K",
-"location": "Montréal, Quebec, Canada",
-"regions": [
-"North America"
-],
-"remote": false,
-"posted": "2026-12-11",
-"url": "https://job-boards.greenhouse.io/2k/jobs/8226910003",
-"sector": "games",
-"role": "environment",
-"contract": false,
-"new": false
-},
-{
 "id": "greenhouse:2k:8226911003",
 "title": "Lead Level Artist",
 "studio": "2K",
@@ -97,6 +81,22 @@
 "remote": false,
 "posted": "2026-12-11",
 "url": "https://job-boards.greenhouse.io/2k/jobs/8226911003",
+"sector": "games",
+"role": "environment",
+"contract": false,
+"new": false
+},
+{
+"id": "greenhouse:2k:8226910003",
+"title": "Lead Level Artist",
+"studio": "2K",
+"location": "Montréal, Quebec, Canada",
+"regions": [
+"North America"
+],
+"remote": false,
+"posted": "2026-12-11",
+"url": "https://job-boards.greenhouse.io/2k/jobs/8226910003",
 "sector": "games",
 "role": "environment",
 "contract": false,
@@ -135,22 +135,6 @@
 "new": false
 },
 {
-"id": "greenhouse:epicgames:6286042004",
-"title": "Lead Character Artist",
-"studio": "Epic Games",
-"location": "Multiple Locations",
-"regions": [
-"North America"
-],
-"remote": false,
-"posted": "2026-12-09",
-"url": "https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004",
-"sector": "games",
-"role": "character",
-"contract": false,
-"new": false
-},
-{
 "id": "greenhouse:epicgames:6284369004",
 "title": "Lead Character Artist",
 "studio": "Epic Games",
@@ -161,6 +145,22 @@
 "remote": false,
 "posted": "2026-12-09",
 "url": "https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004",
+"sector": "games",
+"role": "character",
+"contract": false,
+"new": false
+},
+{
+"id": "greenhouse:epicgames:6286042004",
+"title": "Lead Character Artist",
+"studio": "Epic Games",
+"location": "Multiple Locations",
+"regions": [
+"North America"
+],
+"remote": false,
+"posted": "2026-12-09",
+"url": "https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004",
 "sector": "games",
 "role": "character",
 "contract": false,
