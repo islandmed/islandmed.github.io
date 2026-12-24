@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-23",
+"generated": "2026-12-24",
 "max_age_days": 30,
 "regions": [
 "North America",
@@ -38,6 +38,22 @@
 },
 "studios": 83,
 "roles": [
+{
+"id": "greenhouse:scopely:5517242008",
+"title": "Principal Environment Artist - Unannounced Project",
+"studio": "Scopely",
+"location": "US - United States",
+"regions": [
+"North America"
+],
+"remote": false,
+"posted": "2026-12-23",
+"url": "https://job-boards.greenhouse.io/scopely/jobs/5517242008?gh_jid=5517242008",
+"sector": "games",
+"role": "environment",
+"contract": false,
+"new": true
+},
 {
 "id": "lever-eu:frontier:80a24c6d-7728-4924-a5f9-e38a024bfb2b",
 "title": "Character Artist",
@@ -211,22 +227,6 @@
 "url": "https://jobs.ashbyhq.com/voodoo/ca5d376f-2d8f-46b3-bf3d-1cfe1945dc68",
 "sector": "games",
 "role": "generalist",
-"contract": false,
-"new": false
-},
-{
-"id": "teamtailor:sharkmob:1ecf6c89-d6f6-41b8-b889-5c0c1f95c8d8",
-"title": "Senior Environment Artist",
-"studio": "Sharkmob",
-"location": "Malmö, Sweden",
-"regions": [
-"Europe"
-],
-"remote": false,
-"posted": "2026-11-23",
-"url": "https://career.sharkmob.com/jobs/8779857-senior-environment-artist",
-"sector": "games",
-"role": "environment",
 "contract": false,
 "new": false
 }
