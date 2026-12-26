@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-25",
+"generated": "2026-12-26",
 "max_age_days": 30,
 "regions": [
 "North America",
@@ -68,7 +68,7 @@
 "sector": "games",
 "role": "character",
 "contract": false,
-"new": true
+"new": false
 },
 {
 "id": "ashby:arenanet:d1aafb19-32b1-4529-aeb0-35da042271d2",
